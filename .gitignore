@@ -1,0 +1,6 @@
+﻿*.apk
+*.zip
+build/
+.dart_tool/
+.tool-cache/
+node_modules/

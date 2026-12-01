@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "761049313613",
+    "project_id": "lpu-campus-vicedo-20261201",
+    "storage_bucket": "lpu-campus-vicedo-20261201.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761049313613:android:4b488ff3351f9c33b80704",
+        "android_client_info": {
+          "package_name": "com.patrickvicedo.lpu_week6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbcboJ30T3OWMBv8wcb0_9RS73veGTQBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

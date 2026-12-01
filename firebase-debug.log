@@ -1,0 +1,150 @@
+[debug] [2026-12-01T11:59:22.430Z] ----------------------------------------------------------------------
+[debug] [2026-12-01T11:59:22.433Z] Command:       E:\dsa\Vicedo\.tool-cache\firebase\firebase-cli.exe C:\Users\patri\.cache\firebase\tools\lib\node_modules\firebase-tools\lib\bin\firebase deploy --only firestore:rules --project lpu-campus-vicedo-20261201 --non-interactive
+[debug] [2026-12-01T11:59:22.433Z] CLI Version:   15.37.0
+[debug] [2026-12-01T11:59:22.433Z] Platform:      win32
+[debug] [2026-12-01T11:59:22.433Z] Node Version:  v20.18.2
+[debug] [2026-12-01T11:59:22.434Z] Detected Agent: codex_cli
+[debug] [2026-12-01T11:59:22.434Z] Time:          Tue Dec 01 2026 19:59:22 GMT+0800 (Singapore Standard Time)
+[debug] [2026-12-01T11:59:22.434Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-01T11:59:24.084Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-01T11:59:24.084Z] > authorizing via signed-in user (patrickvicedo91@gmail.com)
+[debug] [2026-12-01T11:59:24.084Z] [iam] checking project lpu-campus-vicedo-20261201 for permissions ["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]
+[debug] [2026-12-01T11:59:24.086Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:24.086Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:24.087Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:testIamPermissions [none]
+[debug] [2026-12-01T11:59:24.087Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:testIamPermissions  x-goog-user-project=lpu-campus-vicedo-20261201
+[debug] [2026-12-01T11:59:24.088Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[debug] [2026-12-01T11:59:24.490Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:testIamPermissions 200
+[debug] [2026-12-01T11:59:24.490Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[info] 
+[info] === Deploying to 'lpu-campus-vicedo-20261201'...
+[info] 
+[info] i  deploying firestore 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-12-01T11:59:24.493Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:24.493Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:24.494Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/services/firestore.googleapis.com [none]
+[debug] [2026-12-01T11:59:24.494Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/services/firestore.googleapis.com  x-goog-user-project=lpu-campus-vicedo-20261201
+[debug] [2026-12-01T11:59:25.775Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/services/firestore.googleapis.com 200
+[debug] [2026-12-01T11:59:25.775Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/services/firestore.googleapis.com [omitted]
+[info] +  firestore: required API firestore.googleapis.com is enabled 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-12-01T11:59:25.787Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:25.787Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:25.787Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/databases/(default) [none]
+[debug] [2026-12-01T11:59:26.134Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/databases/(default) 200
+[debug] [2026-12-01T11:59:26.135Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/databases/(default) {"name":"projects/lpu-campus-vicedo-20261201/databases/(default)","uid":"0c8d3702-e0e8-495c-b75d-6b31ecb14461","createTime":"2026-12-01T11:16:14.172050Z","updateTime":"2026-12-01T11:16:14.172050Z","locationId":"asia-southeast1","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-12-01T11:16:14.172050Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"zas","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"ILaSrpCUspgDMOjPzL+KspgD"}
+[info] i  cloud.firestore: checking firestore.rules for compilation errors... 
+[debug] [2026-12-01T11:59:26.136Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:26.136Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:26.136Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:test [none]
+[debug] [2026-12-01T11:59:26.136Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:test [omitted]
+[debug] [2026-12-01T11:59:27.375Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:test 200
+[debug] [2026-12-01T11:59:27.376Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:test {}
+[info] +  cloud.firestore: rules file firestore.rules compiled successfully 
+[debug] [2026-12-01T11:59:27.377Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:27.377Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:27.387Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases pageSize=10&pageToken=
+[debug] [2026-12-01T11:59:28.538Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases 200
+[debug] [2026-12-01T11:59:28.538Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases {"releases":[{"name":"projects/lpu-campus-vicedo-20261201/releases/cloud.firestore","rulesetName":"projects/lpu-campus-vicedo-20261201/rulesets/62e43178-183e-4fa5-90fb-e139da2c6aab","createTime":"2026-12-01T11:16:20.118733Z","updateTime":"2026-12-01T11:16:20.118733Z"}]}
+[debug] [2026-12-01T11:59:28.539Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:28.539Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:28.539Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets/62e43178-183e-4fa5-90fb-e139da2c6aab [none]
+[debug] [2026-12-01T11:59:29.720Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets/62e43178-183e-4fa5-90fb-e139da2c6aab 200
+[debug] [2026-12-01T11:59:29.720Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets/62e43178-183e-4fa5-90fb-e139da2c6aab [omitted]
+[info] i  firestore: uploading rules firestore.rules... 
+[debug] [2026-12-01T11:59:29.721Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:29.721Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:29.721Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets [none]
+[debug] [2026-12-01T11:59:29.721Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets [omitted]
+[debug] [2026-12-01T11:59:30.878Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets 200
+[debug] [2026-12-01T11:59:30.878Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets {"name":"projects/lpu-campus-vicedo-20261201/rulesets/8aa63ff5-8153-4f1d-863f-065ea5bc0f43","source":{"files":[{"content":"rules_version = '2';\nservice cloud.firestore {\n  match /databases/{database}/documents {\n    match /users/{userId}/tasks/{taskId} {\n      allow read, write: if request.auth != null && request.auth.uid == userId;\n    }\n  }\n}\n","name":"firestore.rules"}]},"createTime":"2026-12-01T11:59:31.110479Z","metadata":{"services":["cloud.firestore"]}}
+[debug] [2026-12-01T11:59:30.878Z] [rules] created ruleset projects/lpu-campus-vicedo-20261201/rulesets/8aa63ff5-8153-4f1d-863f-065ea5bc0f43
+[debug] [2026-12-01T11:59:30.878Z] [rules] releasing cloud.firestore with ruleset projects/lpu-campus-vicedo-20261201/rulesets/8aa63ff5-8153-4f1d-863f-065ea5bc0f43
+[debug] [2026-12-01T11:59:30.878Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:30.879Z] Checked if tokens are valid: true, expires at: 1796129802937
+[debug] [2026-12-01T11:59:30.879Z] >>> [apiv2][query] PATCH https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases/cloud.firestore [none]
+[debug] [2026-12-01T11:59:30.879Z] >>> [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases/cloud.firestore {"release":{"name":"projects/lpu-campus-vicedo-20261201/releases/cloud.firestore","rulesetName":"projects/lpu-campus-vicedo-20261201/rulesets/8aa63ff5-8153-4f1d-863f-065ea5bc0f43"}}
+[debug] [2026-12-01T11:59:32.030Z] <<< [apiv2][status] PATCH https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases/cloud.firestore 200
+[debug] [2026-12-01T11:59:32.030Z] <<< [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases/cloud.firestore {"name":"projects/lpu-campus-vicedo-20261201/releases/cloud.firestore","rulesetName":"projects/lpu-campus-vicedo-20261201/rulesets/8aa63ff5-8153-4f1d-863f-065ea5bc0f43","createTime":"2026-12-01T11:16:20.118733Z","updateTime":"2026-12-01T11:59:32.276064Z"}
+[debug] [2026-12-01T11:59:32.031Z] [rules] updated release projects/lpu-campus-vicedo-20261201/releases/cloud.firestore
+[info] +  firestore: released rules firestore.rules to cloud.firestore 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/lpu-campus-vicedo-20261201/overview
+[debug] [2026-12-01T15:47:42.541Z] ----------------------------------------------------------------------
+[debug] [2026-12-01T15:47:42.714Z] Command:       E:\dsa\Vicedo\.tool-cache\firebase\firebase-cli.exe C:\Users\patri\.cache\firebase\tools\lib\node_modules\firebase-tools\lib\bin\firebase deploy --only firestore:rules --project lpu-campus-vicedo-20261201 --non-interactive
+[debug] [2026-12-01T15:47:42.715Z] CLI Version:   15.37.0
+[debug] [2026-12-01T15:47:42.715Z] Platform:      win32
+[debug] [2026-12-01T15:47:42.715Z] Node Version:  v20.18.2
+[debug] [2026-12-01T15:47:42.715Z] Detected Agent: codex_cli
+[debug] [2026-12-01T15:47:42.715Z] Time:          Tue Dec 01 2026 23:47:42 GMT+0800 (Singapore Standard Time)
+[debug] [2026-12-01T15:47:42.716Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-01T15:48:09.654Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-01T15:48:09.654Z] > authorizing via signed-in user (patrickvicedo91@gmail.com)
+[debug] [2026-12-01T15:48:09.654Z] [iam] checking project lpu-campus-vicedo-20261201 for permissions ["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]
+[debug] [2026-12-01T15:48:09.656Z] Checked if tokens are valid: false, expires at: 1796129802937
+[debug] [2026-12-01T15:48:09.656Z] Checked if tokens are valid: false, expires at: 1796129802937
+[debug] [2026-12-01T15:48:09.656Z] > refreshing access token with scopes: []
+[debug] [2026-12-01T15:48:09.659Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-01T15:48:09.659Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-01T15:48:09.850Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-01T15:48:09.851Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-01T15:48:09.873Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:testIamPermissions [none]
+[debug] [2026-12-01T15:48:09.874Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:testIamPermissions  x-goog-user-project=lpu-campus-vicedo-20261201
+[debug] [2026-12-01T15:48:09.874Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[debug] [2026-12-01T15:48:10.906Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:testIamPermissions 200
+[debug] [2026-12-01T15:48:10.906Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[info] 
+[info] === Deploying to 'lpu-campus-vicedo-20261201'...
+[info] 
+[info] i  deploying firestore 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-12-01T15:48:10.909Z] Checked if tokens are valid: true, expires at: 1796143688851
+[debug] [2026-12-01T15:48:10.909Z] Checked if tokens are valid: true, expires at: 1796143688851
+[debug] [2026-12-01T15:48:10.909Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/databases/(default) [none]
+[debug] [2026-12-01T15:48:11.246Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/databases/(default) 200
+[debug] [2026-12-01T15:48:11.247Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/databases/(default) {"name":"projects/lpu-campus-vicedo-20261201/databases/(default)","uid":"0c8d3702-e0e8-495c-b75d-6b31ecb14461","createTime":"2026-12-01T11:16:14.172050Z","updateTime":"2026-12-01T11:16:14.172050Z","locationId":"asia-southeast1","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-12-01T14:48:11.767923Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"zas","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"IOD0i6HHspgDMOjPzL+KspgD"}
+[info] i  cloud.firestore: checking firestore.rules for compilation errors... 
+[debug] [2026-12-01T15:48:11.249Z] Checked if tokens are valid: true, expires at: 1796143688851
+[debug] [2026-12-01T15:48:11.249Z] Checked if tokens are valid: true, expires at: 1796143688851
+[debug] [2026-12-01T15:48:11.249Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:test [none]
+[debug] [2026-12-01T15:48:11.249Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:test [omitted]
+[debug] [2026-12-01T15:48:12.461Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:test 200
+[debug] [2026-12-01T15:48:12.461Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201:test {}
+[info] +  cloud.firestore: rules file firestore.rules compiled successfully 
+[debug] [2026-12-01T15:48:12.462Z] Checked if tokens are valid: true, expires at: 1796143688851
+[debug] [2026-12-01T15:48:12.462Z] Checked if tokens are valid: true, expires at: 1796143688851
+[debug] [2026-12-01T15:48:12.463Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases pageSize=10&pageToken=
+[debug] [2026-12-01T15:48:12.745Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases 200
+[debug] [2026-12-01T15:48:12.746Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases {"releases":[{"name":"projects/lpu-campus-vicedo-20261201/releases/cloud.firestore","rulesetName":"projects/lpu-campus-vicedo-20261201/rulesets/8aa63ff5-8153-4f1d-863f-065ea5bc0f43","createTime":"2026-12-01T11:16:20.118733Z","updateTime":"2026-12-01T11:59:32.276064Z"}]}
+[debug] [2026-12-01T15:48:12.746Z] Checked if tokens are valid: true, expires at: 1796143688851
+[debug] [2026-12-01T15:48:12.746Z] Checked if tokens are valid: true, expires at: 1796143688851
+[debug] [2026-12-01T15:48:12.746Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets/8aa63ff5-8153-4f1d-863f-065ea5bc0f43 [none]
+[debug] [2026-12-01T15:48:13.859Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets/8aa63ff5-8153-4f1d-863f-065ea5bc0f43 200
+[debug] [2026-12-01T15:48:13.859Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets/8aa63ff5-8153-4f1d-863f-065ea5bc0f43 [omitted]
+[info] i  firestore: uploading rules firestore.rules... 
+[debug] [2026-12-01T15:48:13.861Z] Checked if tokens are valid: true, expires at: 1796143688851
+[debug] [2026-12-01T15:48:13.861Z] Checked if tokens are valid: true, expires at: 1796143688851
+[debug] [2026-12-01T15:48:13.861Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets [none]
+[debug] [2026-12-01T15:48:13.861Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets [omitted]
+[debug] [2026-12-01T15:48:15.050Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets 200
+[debug] [2026-12-01T15:48:15.050Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/rulesets {"name":"projects/lpu-campus-vicedo-20261201/rulesets/996d0be2-f777-46b5-ab06-b4890a1fb785","source":{"files":[{"content":"rules_version = '2';\nservice cloud.firestore {\n  match /databases/{database}/documents {\n    match /users/{userId}/{document=**} {\n      allow read, write: if request.auth != null && request.auth.uid == userId;\n    }\n  }\n}\n","name":"firestore.rules"}]},"createTime":"2026-12-01T15:48:15.481103Z","metadata":{"services":["cloud.firestore"]}}
+[debug] [2026-12-01T15:48:15.050Z] [rules] created ruleset projects/lpu-campus-vicedo-20261201/rulesets/996d0be2-f777-46b5-ab06-b4890a1fb785
+[debug] [2026-12-01T15:48:15.051Z] [rules] releasing cloud.firestore with ruleset projects/lpu-campus-vicedo-20261201/rulesets/996d0be2-f777-46b5-ab06-b4890a1fb785
+[debug] [2026-12-01T15:48:15.051Z] Checked if tokens are valid: true, expires at: 1796143688851
+[debug] [2026-12-01T15:48:15.051Z] Checked if tokens are valid: true, expires at: 1796143688851
+[debug] [2026-12-01T15:48:15.051Z] >>> [apiv2][query] PATCH https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases/cloud.firestore [none]
+[debug] [2026-12-01T15:48:15.051Z] >>> [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases/cloud.firestore {"release":{"name":"projects/lpu-campus-vicedo-20261201/releases/cloud.firestore","rulesetName":"projects/lpu-campus-vicedo-20261201/rulesets/996d0be2-f777-46b5-ab06-b4890a1fb785"}}
+[debug] [2026-12-01T15:48:16.197Z] <<< [apiv2][status] PATCH https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases/cloud.firestore 200
+[debug] [2026-12-01T15:48:16.197Z] <<< [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/lpu-campus-vicedo-20261201/releases/cloud.firestore {"name":"projects/lpu-campus-vicedo-20261201/releases/cloud.firestore","rulesetName":"projects/lpu-campus-vicedo-20261201/rulesets/996d0be2-f777-46b5-ab06-b4890a1fb785","createTime":"2026-12-01T11:16:20.118733Z","updateTime":"2026-12-01T15:48:16.628647Z"}
+[debug] [2026-12-01T15:48:16.197Z] [rules] updated release projects/lpu-campus-vicedo-20261201/releases/cloud.firestore
+[info] +  firestore: released rules firestore.rules to cloud.firestore 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/lpu-campus-vicedo-20261201/overview
